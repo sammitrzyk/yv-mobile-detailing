@@ -382,115 +382,89 @@ export default function Home() {
       {/* ── THE YV DIFFERENCE ── */}
       <section style={{ position: "relative", background: "#0C0A08", overflow: "hidden" }}>
 
-        {/* ── BACKGROUND LAYER: covers entire section including text column ── */}
+        {/* BACKGROUND: full-section atmospheric image */}
         <div style={{ position: "absolute", inset: 0, zIndex: 0 }}>
-          {/* full-section atmospheric image — raised to ~18% so atmosphere is felt */}
           <div style={{ position: "absolute", inset: 0, opacity: 0.20 }}>
             <Image src="/uploads/inshop.jpg" alt="" fill className="object-cover" style={{ objectPosition: "center 40%" }} sizes="100vw" />
           </div>
-          {/* softer vignette — edges darken but centre breathes */}
+          {/* edge vignette */}
           <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 100% 95% at 50% 48%,transparent 32%,rgba(0,0,0,0.55) 100%)" }} />
-          {/* subtle neutral depth behind text column */}
-          <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 55% 70% at 75% 44%,rgba(10,9,8,0.22) 0%,transparent 75%)" }} />
+          {/* centre depth */}
+          <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 70% 75% at 50% 44%,rgba(10,9,8,0.18) 0%,transparent 75%)" }} />
         </div>
 
-        {/* top: black-dominant fade — red section dissolves to dark */}
+        {/* top fade */}
         <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 210, background: "linear-gradient(180deg,rgba(8,6,5,0.76) 0%,rgba(5,4,3,0.2) 55%,transparent 100%)", pointerEvents: "none", zIndex: 3 }} />
-        {/* bottom: cinematic fade into Real Results */}
+        {/* bottom fade */}
         <div aria-hidden="true" style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 200, background: "linear-gradient(0deg,rgba(3,2,1,0.99) 0%,rgba(3,2,1,0.6) 50%,transparent 100%)", pointerEvents: "none", zIndex: 3 }} />
 
-        {/* ── CONTENT: full-bleed flex layout ── */}
-        <div className="flex flex-col lg:flex-row" style={{ minHeight: 580, position: "relative", zIndex: 1 }}>
+        {/* CONTENT — centered full-width container */}
+        <div style={{ position: "relative", zIndex: 1, maxWidth: 1180, margin: "0 auto", padding: "5rem 1.5rem 5.5rem" }}>
 
-          {/* Image pane — left focal element */}
-          <div className="relative h-[280px] lg:h-auto lg:flex-none" style={{ overflow: "hidden", flexBasis: "44%" }}>
-            <Image
-              src="/uploads/buff.jpeg"
-              alt="YV detailer at work"
-              fill
-              className="object-cover"
-              style={{ objectPosition: "center 30%" }}
-              sizes="(max-width:1024px) 100vw, 44vw"
-            />
-            {/* base darkening */}
-            <div style={{ position: "absolute", inset: 0, background: "rgba(4,3,2,0.42)" }} />
-            {/* top fade */}
-            <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: "36%", background: "linear-gradient(180deg,rgba(5,4,3,0.8) 0%,transparent 100%)", pointerEvents: "none" }} />
-            {/* right-edge melt into text column — desktop only */}
-            <div aria-hidden="true" className="hidden lg:block" style={{ position: "absolute", top: 0, right: 0, bottom: 0, width: "58%", background: "linear-gradient(270deg,rgba(5,4,3,0.98) 0%,rgba(5,4,3,0.62) 32%,rgba(5,4,3,0.16) 66%,transparent 100%)", pointerEvents: "none" }} />
-            {/* bottom melt — mobile only */}
-            <div aria-hidden="true" className="lg:hidden" style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: "65%", background: "linear-gradient(0deg,rgba(5,4,3,0.98) 0%,transparent 100%)", pointerEvents: "none" }} />
-            {/* corner vignette */}
-            <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 135% 120% at 15% 58%,transparent 20%,rgba(0,0,0,0.58) 100%)", pointerEvents: "none" }} />
+          {/* editorial header — narrower column for readability */}
+          <div style={{ maxWidth: 680, marginBottom: "3rem" }}>
+
+            {/* eyebrow */}
+            <div style={{ display: "flex", alignItems: "center", gap: "0.55rem", marginBottom: "0.75rem" }}>
+              <span style={{ display: "block", width: 24, height: 2, background: "#C41C1C", flexShrink: 0 }} />
+              <span style={{ fontFamily: "var(--font-outfit)", fontSize: "0.57rem", fontWeight: 700, letterSpacing: "0.24em", textTransform: "uppercase", color: "#C41C1C" }}>
+                The YV Difference
+              </span>
+            </div>
+
+            <h2 style={{ fontFamily: "var(--font-bebas-neue)", fontSize: "clamp(2.4rem,3.6vw,3.4rem)", fontWeight: 400, letterSpacing: "0.02em", color: "#F0EDE6", margin: "0 0 1.15rem", lineHeight: 1.04 }}>
+              Every car gets the<br />same level of care.
+            </h2>
+
+            <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", color: "#888888", lineHeight: 1.76, margin: "0 0 0.8rem" }}>
+              Whether it is a daily driver, family SUV, work truck, or high-end vehicle, the goal stays the same — clean it carefully, prep it properly, and make the whole car feel finished.
+            </p>
+            <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", color: "#787878", lineHeight: 1.76, margin: "0 0 0.8rem" }}>
+              We focus on the areas that make the biggest difference: seats, carpets, mats, panels, glass, wheels, trim, door jambs, high-touch surfaces, and the spots most quick cleans rush past.
+            </p>
+            <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.75rem", color: "#5C5C5C", lineHeight: 1.6, margin: "0 0 1.8rem", fontStyle: "italic" }}>
+              No rushed wipe-downs. No guessing. Just the right service for the condition of the car.
+            </p>
+
+            {/* CTAs */}
+            <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap" }}>
+              <Link href="/contact" style={{ background: "#C41C1C", color: "#fff", fontFamily: "var(--font-outfit)", fontSize: "0.69rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", padding: "12px 22px", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
+                Request a Quote
+              </Link>
+              <Link href="/detailing" style={{ background: "transparent", color: "#888888", fontFamily: "var(--font-outfit)", fontSize: "0.69rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", padding: "12px 22px", border: "1px solid #1C1C1C", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
+                View Services
+              </Link>
+            </div>
+
           </div>
 
-          {/* Editorial pane — right */}
-          <div className="flex-1 px-6 pt-12 pb-16 lg:px-12 lg:pt-16 lg:pb-20" style={{ display: "flex", alignItems: "flex-start", position: "relative" }}>
-            <div style={{ maxWidth: 560, width: "100%" }}>
+          {/* Proof grid — 2×2, spans full content width */}
+          <div style={{ position: "relative", overflow: "hidden", border: "1px solid rgba(255,255,255,0.1)", backdropFilter: "blur(4px)", WebkitBackdropFilter: "blur(4px)", background: "rgba(10,8,7,0.58)" }}>
+            <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "linear-gradient(135deg,rgba(196,28,28,0.08) 0%,transparent 52%)", pointerEvents: "none" }} />
+            <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 1, background: "rgba(196,28,28,0.28)" }} />
 
-              {/* eyebrow with rule accent */}
-              <div style={{ display: "flex", alignItems: "center", gap: "0.55rem", marginBottom: "0.75rem" }}>
-                <span style={{ display: "block", width: 24, height: 2, background: "#C41C1C", flexShrink: 0 }} />
-                <span style={{ fontFamily: "var(--font-outfit)", fontSize: "0.57rem", fontWeight: 700, letterSpacing: "0.24em", textTransform: "uppercase", color: "#C41C1C" }}>
-                  The YV Difference
-                </span>
-              </div>
-
-              <h2 style={{ fontFamily: "var(--font-bebas-neue)", fontSize: "clamp(2.4rem,3.6vw,3.4rem)", fontWeight: 400, letterSpacing: "0.02em", color: "#F0EDE6", margin: "0 0 1.15rem", lineHeight: 1.04 }}>
-                Every car gets the<br />same level of care.
-              </h2>
-
-              <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", color: "#888888", lineHeight: 1.76, margin: "0 0 0.8rem" }}>
-                Whether it is a daily driver, family SUV, work truck, or high-end vehicle, the goal stays the same — clean it carefully, prep it properly, and make the whole car feel finished.
-              </p>
-              <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", color: "#787878", lineHeight: 1.76, margin: "0 0 0.8rem" }}>
-                We focus on the areas that make the biggest difference: seats, carpets, mats, panels, glass, wheels, trim, door jambs, high-touch surfaces, and the spots most quick cleans rush past.
-              </p>
-              <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.75rem", color: "#5C5C5C", lineHeight: 1.6, margin: "0 0 1.8rem", fontStyle: "italic" }}>
-                No rushed wipe-downs. No guessing. Just the right service for the condition of the car.
-              </p>
-
-              {/* CTAs */}
-              <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap", marginBottom: "2.4rem" }}>
-                <Link href="/contact" style={{ background: "#C41C1C", color: "#fff", fontFamily: "var(--font-outfit)", fontSize: "0.69rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", padding: "12px 22px", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
-                  Request a Quote
-                </Link>
-                <Link href="/detailing" style={{ background: "transparent", color: "#888888", fontFamily: "var(--font-outfit)", fontSize: "0.69rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", padding: "12px 22px", border: "1px solid #1C1C1C", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
-                  View Services
-                </Link>
-              </div>
-
-              {/* Proof points — glassy panel, background atmosphere shows through */}
-              <div style={{ position: "relative", overflow: "hidden", border: "1px solid rgba(255,255,255,0.1)", backdropFilter: "blur(4px)", WebkitBackdropFilter: "blur(4px)", background: "rgba(10,8,7,0.58)" }}>
-                {/* warm diagonal gradient inside panel */}
-                <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "linear-gradient(135deg,rgba(196,28,28,0.08) 0%,transparent 52%)", pointerEvents: "none" }} />
-                {/* thin red top-edge accent */}
-                <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 1, background: "rgba(196,28,28,0.28)" }} />
-
-                <div className="grid grid-cols-2" style={{ position: "relative" }}>
-                  {yvStandardPoints.map((p, i) => (
-                    <div
-                      key={p.title}
-                      style={{
-                        padding: "1.1rem 1.2rem",
-                        borderRight: i % 2 === 0 ? "1px solid rgba(255,255,255,0.085)" : "none",
-                        borderBottom: i < 2 ? "1px solid rgba(255,255,255,0.085)" : "none",
-                      }}
-                    >
-                      <span style={{ display: "block", fontFamily: "var(--font-outfit)", fontSize: "0.46rem", fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(196,28,28,0.68)", marginBottom: "0.3rem", lineHeight: 1 }}>
-                        0{i + 1}
-                      </span>
-                      <h4 style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", fontWeight: 700, color: "#D8D3CB", margin: "0 0 0.3rem", lineHeight: 1.3 }}>
-                        {p.title}
-                      </h4>
-                      <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.72rem", color: "rgba(255,255,255,0.54)", lineHeight: 1.62, margin: 0 }}>
-                        {p.body}
-                      </p>
-                    </div>
-                  ))}
+            <div className="grid grid-cols-2 lg:grid-cols-4" style={{ position: "relative" }}>
+              {yvStandardPoints.map((p, i) => (
+                <div
+                  key={p.title}
+                  style={{
+                    padding: "1.4rem 1.5rem",
+                    borderRight: i < 3 ? "1px solid rgba(255,255,255,0.085)" : "none",
+                    borderBottom: i < 2 ? "1px solid rgba(255,255,255,0.085)" : "none",
+                  }}
+                  className={i < 2 ? "border-b-[rgba(255,255,255,0.085)]" : ""}
+                >
+                  <span style={{ display: "block", fontFamily: "var(--font-outfit)", fontSize: "0.46rem", fontWeight: 700, letterSpacing: "0.2em", textTransform: "uppercase", color: "rgba(196,28,28,0.68)", marginBottom: "0.35rem", lineHeight: 1 }}>
+                    0{i + 1}
+                  </span>
+                  <h4 style={{ fontFamily: "var(--font-outfit)", fontSize: "0.83rem", fontWeight: 700, color: "#D8D3CB", margin: "0 0 0.35rem", lineHeight: 1.3 }}>
+                    {p.title}
+                  </h4>
+                  <p style={{ fontFamily: "var(--font-outfit)", fontSize: "0.72rem", color: "rgba(255,255,255,0.54)", lineHeight: 1.62, margin: 0 }}>
+                    {p.body}
+                  </p>
                 </div>
-              </div>
-
+              ))}
             </div>
           </div>
 
