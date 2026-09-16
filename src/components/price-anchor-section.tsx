@@ -20,13 +20,13 @@ export function PriceAnchorSection() {
         <div className="price-anchor-col">
           <span className="price-anchor-eyebrow">What YV Builds In</span>
           <h2 className="pac-heading-right">
-            A full reset<br />starts at $260.
+            A full reset<br />starts at $289.
           </h2>
           <p className="pac-body pac-body--right">
             Interior cleaning, exterior prep, protected surfaces, and a cleaner finish — without turning every normal step into an upsell.
           </p>
           <Link href="/detailing" className="price-anchor-cta">Book Full Detail</Link>
-          <span className="price-anchor-note">Shop pricing starts at $260. Mobile service available from $300.</span>
+          <span className="price-anchor-note">Shop pricing starts at $289. Mobile service available from $339.</span>
         </div>
 
       </div>

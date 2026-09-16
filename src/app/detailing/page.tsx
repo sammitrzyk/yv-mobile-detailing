@@ -22,10 +22,10 @@ const packages = [
     bestFor: "Deep interior cleaning for seats, carpets, mats, panels, vents, cupholders, glass, and high-touch areas.",
     featured: false,
     vehiclePricing: [
-      { label: "Coupe / Sedan", mobile: "$240", shop: "$200" },
-      { label: "Small SUV / Small Pickup", mobile: "$260", shop: "$220" },
-      { label: "Large SUV / Full-Size Pickup", mobile: "$280", shop: "$240" },
-      { label: "Minivan", mobile: "$300", shop: "$260" },
+      { label: "Coupe / Sedan", mobile: "$279", shop: "$229" },
+      { label: "Small SUV / Small Pickup", mobile: "$299", shop: "$249" },
+      { label: "Large SUV / Full-Size Pickup", mobile: "$319", shop: "$269" },
+      { label: "Minivan", mobile: "$339", shop: "$289" },
     ],
     features: [
       "Full interior vacuum",
@@ -40,7 +40,7 @@ const packages = [
       "Odor, crumbs & buildup addressed",
     ],
     cta: "Book Interior Detail",
-    note: "Shop drop-off saves $40.",
+    note: "Shop drop-off saves $50.",
   },
   {
     id: "full",
@@ -51,10 +51,10 @@ const packages = [
     bestFor: "The complete reset — interior and exterior cleaned together for the best overall value.",
     featured: true,
     vehiclePricing: [
-      { label: "Coupe / Sedan", mobile: "$300", shop: "$260" },
-      { label: "Small SUV / Small Pickup", mobile: "$320", shop: "$280" },
-      { label: "Large SUV / Full-Size Pickup", mobile: "$340", shop: "$300" },
-      { label: "Minivan", mobile: "$360", shop: "$320" },
+      { label: "Coupe / Sedan", mobile: "$339", shop: "$289" },
+      { label: "Small SUV / Small Pickup", mobile: "$359", shop: "$309" },
+      { label: "Large SUV / Full-Size Pickup", mobile: "$379", shop: "$329" },
+      { label: "Minivan", mobile: "$399", shop: "$349" },
     ],
     features: [
       "Full Interior Detail included",
@@ -70,14 +70,14 @@ const packages = [
     id: "exterior",
     name: "Exterior Only Detail",
     subtitle: "Exterior-Focused Cleaning",
-    price: "$129",
+    price: "$139",
     badge: "Exterior Detail",
     bestFor: "Exterior-focused cleaning for road film, bugs, wheels, tires, glass, trim, and outside buildup.",
     featured: false,
     vehiclePricing: [
-      { label: "Coupe / Sedan", mobile: "$140", shop: "$100" },
-      { label: "Small SUV / Small Pickup", mobile: "$150", shop: "$110" },
-      { label: "Large SUV / Full-Size Pickup / Minivan", mobile: "$160", shop: "$120" },
+      { label: "Coupe / Sedan", mobile: "$189", shop: "$139" },
+      { label: "Small SUV / Small Pickup", mobile: "$199", shop: "$149" },
+      { label: "Large SUV / Full-Size Pickup / Minivan", mobile: "$209", shop: "$159" },
     ],
     features: [
       "Exterior hand wash",
@@ -91,7 +91,7 @@ const packages = [
       "Tires dressed",
     ],
     cta: "Book Exterior Detail",
-    note: "Shop drop-off saves $40.",
+    note: "Shop drop-off saves $50.",
   },
 ];
 
@@ -124,7 +124,7 @@ const faqItems = [
   },
   {
     q: "Do you offer mobile detailing?",
-    a: "Yes. All detail packages are available as mobile service within roughly 15–20 miles of Lemoyne, PA. A $40 mobile fee applies. We bring everything needed — water, power, and equipment.",
+    a: "Yes. All detail packages are available as mobile service within roughly 15–20 miles of Lemoyne, PA. A $50 mobile fee applies. We bring everything needed — water, power, and equipment.",
   },
   {
     q: "Can ceramic coating be done mobile?",
@@ -140,7 +140,7 @@ const faqItems = [
   },
   {
     q: "How much does car detailing cost in Lemoyne, PA?",
-    a: "Interior Only starts at $229, Exterior Only at $129, and Full Detail at $289 for coupes and sedans. Pricing adjusts for larger vehicles — SUVs, trucks, and minivans are $20–$60 more depending on size. A $40 mobile fee applies to all mobile appointments.",
+    a: "Interior Only starts at $229, Exterior Only at $139, and Full Detail at $289 for coupes and sedans. Pricing adjusts for larger vehicles — SUVs, trucks, and minivans are $10–$60 more depending on size. A $50 mobile fee applies to all mobile appointments.",
   },
   {
     q: "Should I book online or request a quote?",
